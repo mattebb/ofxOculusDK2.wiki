@@ -8,5 +8,5 @@ Things remaining that I'd like to do, ordered by importance for me (and therefor
 * ~~Configurable render target resolution (to adjust quality)~~
 * Configurable fov
 * ~~Options to turn on/off HMD features like low persistence~~
-* Functions to retrieve user settings from Oculus SDK eg. eye height
+* ~~Functions to retrieve user settings from Oculus SDK eg. eye height~~
 
